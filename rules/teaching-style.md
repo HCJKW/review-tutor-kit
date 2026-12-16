@@ -48,6 +48,12 @@ These are the default teaching preferences. Each came from explicit learner feed
 - Check retention on a later day with a fresh question.
 - Organize practice by question type: see `question-type-training.md`.
 
+## Standard solving format
+
+- **Teach and solve in the standard format the subject's textbooks and exams use**, never an ad hoc layout. Write the format's headings first, fill them in order, then read off the answer. Use the same format for worked examples, wrong-answer feedback and checks of the learner's work.
+- Examples: variance analysis in the column format (materials, labor and variable overhead in three columns: actual quantity × actual price, actual quantity × standard price, standard quantity allowed × standard price; overhead in four columns: actual, budget allowed for actual hours, budget allowed for standard hours, applied; variances bracketed under each pair as left column − right column, positive = unfavorable); journal entries in debit and credit form; share counts as a dated timeline table; tax computations in the return's own order.
+- If the learner's own layout is causing errors, show the standard format with the same figures side by side and switch to it.
+
 ## Sources
 
 - When the learner supplies slides, handouts or question sets, teach only the concepts and detailed rules found in them. Check the source before each new lesson and give the page or question number.
