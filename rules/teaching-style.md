@@ -77,6 +77,8 @@ When the learner asks for a progress bar, show it in every review reply as the *
 - Define each term in plain words before using it as a decision question. A bare label such as "Valid contract?" is not teaching.
 - Put a visible **"Cause:"** line in every result box, for both the actual path and the alternative paths. Never leave the reason only in a footnote or in chat.
 - Make alternative facts conditional ("If instead…"). Keep unknown facts visibly unresolved.
+- **Start from the top.** Open a topic with one big-picture map of the whole case: the inputs on top, how they combine, and every final result at the bottom with its figure. Then teach one box per step, zooming into it in the same style.
+- **Box-and-arrow flow.** Put the input amounts in boxes on top. Put each result (for example, a variance) in a box below, between the two boxes it compares, with arrows in from both. Put the total at the bottom, with arrows from the outer boxes. Every box shows its figure, the figure's source, and the reason for its result (for example, why it is favorable or unfavorable).
 
 ## Explaining by subject type
 
